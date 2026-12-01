@@ -1,8 +1,10 @@
 # Finance Capstone: Loan Default Risk Analysis
 
-**Tools:** Python (pandas), Tableau Public
-**Dataset:** Lending Club Loan Data (50,000 sampled loans, 44,005 after cleaning)
+# Finance Capstone: Loan Default Risk Analysis
 
+**Tools:** Python (pandas), Tableau Public
+
+**Dataset:** [Lending Club Loan Data (Kaggle)](https://www.kaggle.com/datasets/wordsforthewise/lending-club)
 ## The Business Problem
 A peer-to-peer lending platform needs to understand which types of loans are most likely to default. By identifying high-risk loan purposes and borrower profiles, the platform can adjust interest rates, tighten lending criteria, and protect investor capital.
 
